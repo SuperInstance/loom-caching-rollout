@@ -1,0 +1,18 @@
+# Loom Caching Rollout Configuration
+# Copy this to /etc/loom-caching-rollout.conf and customize
+
+# Cloudflare Configuration
+CLOUDFLARE_ZONE_ID="your-cloudflare-zone-id"
+CLOUDFLARE_API_TOKEN="your-cloudflare-api-token-with-read-metrics-permissions"
+
+# Fleet Configuration
+LOOM_FLEET_TAG="loom-fleet-instances"
+ROLLOUT_PERCENT=25
+
+# Health Check Thresholds
+HEALTH_CHECK_ERROR_THRESHOLD=5      # Percentage error rate threshold
+HEALTH_CHECK_LATENCY_THRESHOLD=1000 # Max acceptable response time (ms)
+
+# Monitoring Settings
+MONITORING_DURATION=300           # Total monitoring time (seconds)
+MONITORING_INTERVAL=60            # Check interval (seconds)
